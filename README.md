@@ -4,35 +4,7 @@ This repository contains a low-level design implementation of a BookMyShow-like 
 
 The actual Java source code lives in `book-my-show-design/book-my-show/`. A more focused project write-up also exists inside that folder, while this root README gives a broader repository-level overview.
 
-## Repository Structure
 
-```text
-LLD-Book_my_show/
-├── .gitignore
-├── README.md
-└── book-my-show-design/
-    └── book-my-show/
-        ├── Main.java
-        ├── BookMyShow.java
-        ├── Booking.java
-        ├── Payment.java
-        ├── PricingStrategy.java
-        ├── Screen.java
-        ├── Seat.java
-        ├── Show.java
-        ├── ShowTiming.java
-        ├── Theater.java
-        ├── User.java
-        ├── WeekdayPricing.java
-        ├── WeekendPricing.java
-        ├── BookingStatus.java
-        ├── PaymentStatus.java
-        ├── SeatStatus.java
-        ├── SeatType.java
-        ├── ShowStatus.java
-        ├── bookmyshow.png
-        └── README.md
-```
 
 ## Project Objective
 
@@ -421,8 +393,5 @@ This is a clean LLD/demo implementation, so a few production concerns are intent
 - persist data to a database
 - expose REST APIs on top of the domain model
 
-## Notes
 
-- No source code was modified while expanding this documentation.
-- The original detailed project README remains available in `book-my-show-design/book-my-show/README.md`.
-# LLD_Book_My_Show
+
